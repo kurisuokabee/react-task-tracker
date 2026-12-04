@@ -128,50 +128,50 @@ function App() {
   );
 }
 
-function qualityGateTest(value) {
-  let result = 0;
+// function qualityGateTest(value) {
+//   let result = 0;
 
-  if (value > 10) {
-    result += 1;
-  }
+//   if (value > 10) {
+//     result += 1;
+//   }
 
-  if (value > 20) {
-    result += 2;
-  }
+//   if (value > 20) {
+//     result += 2;
+//   }
 
-  if (value > 30) {
-    result += 3;
-  }
+//   if (value > 30) {
+//     result += 3;
+//   }
 
-  if (value > 40) {
-    result += 4;
-  }
+//   if (value > 40) {
+//     result += 4;
+//   }
 
-  if (value > 50) {
-    result += 5;
-  }
+//   if (value > 50) {
+//     result += 5;
+//   }
 
-  if (value > 60) {
-    result += 6;
-  }
+//   if (value > 60) {
+//     result += 6;
+//   }
 
-  if (value > 70) {
-    result += 7;
-  }
+//   if (value > 70) {
+//     result += 7;
+//   }
 
-  if (value > 80) {
-    result += 8;
-  }
+//   if (value > 80) {
+//     result += 8;
+//   }
 
-  if (value > 90) {
-    result += 9;
-  }
+//   if (value > 90) {
+//     result += 9;
+//   }
 
-  if (value < 0) {
-    result = 0;
-  }
+//   if (value < 0) {
+//     result = 0;
+//   }
 
-  return result;
-}
+//   return result;
+// }
 
 export default App;
