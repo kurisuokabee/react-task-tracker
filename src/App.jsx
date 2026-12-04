@@ -128,4 +128,12 @@ function App() {
   );
 }
 
+function qualityGateTest(value) {
+  if (value > 100) {
+    return "High";
+  }
+
+  return "Normal";
+}
+
 export default App;
