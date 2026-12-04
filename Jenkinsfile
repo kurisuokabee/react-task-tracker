@@ -51,7 +51,23 @@ pipeline {
                 }
             }
         }
+        stage('Check SonarQube Task') {
+            when {
+                branch 'main'
+            }
+            steps {
+                script {
+                    withSonarQubeEnv('SonarQube') {
+                        sh '''
+                            TASK_ID=$(grep "^ceTaskId=" .scannerwork/report-task.txt | cut -d= -f2)
 
+                            curl -sS -u "$SONAR_AUTH_TOKEN:" \
+                                "$SONAR_HOST_URL/api/ce/task?id=$TASK_ID"
+                        '''
+                    }
+                }
+            }
+        }
         stage('Quality Gate') {
             when {
                 branch 'main'
